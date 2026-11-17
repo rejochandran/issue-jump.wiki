@@ -4,7 +4,7 @@ Issue Jump is a Chrome extension that takes you to any issue in one keystroke. P
 
 It works with **Jira**, **GitHub**, **GitLab** and **Linear**, and with any other tracker you can give a link pattern for.
 
-![The Issue Jump popup with recent issues from Jira, GitHub and Linear](images/popup.png)
+<img src="images/popup.png" alt="The Issue Jump popup with recent issues from Jira, GitHub and Linear" width="400">
 
 ## Start here
 
@@ -30,6 +30,7 @@ It works with **Jira**, **GitHub**, **GitLab** and **Linear**, and with any othe
 
 ## Get help or ask for something
 
-- **Something not working?** Check [[Troubleshooting]], then [report a bug](https://github.com/rejochandran/issue-jump/issues/new?template=bug.yml).
+- **Something not working?** Check [[Troubleshooting]], then [report it](https://github.com/rejochandran/issue-jump/issues/new/choose).
+- **Something wrong on these pages?** [Report a documentation problem](https://github.com/rejochandran/issue-jump/issues/new?template=docs.yml).
 - **Have an idea, or want another tracker?** [Post it in Ideas](https://github.com/rejochandran/issue-jump/discussions/new?category=ideas) or [upvote existing ones](https://github.com/rejochandran/issue-jump/discussions/categories/ideas?discussions_q=category%3AIdeas+sort%3Atop).
 - **Have a question?** [Ask in Q&A](https://github.com/rejochandran/issue-jump/discussions/new?category=q-a).
